@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.cache/
+.DS_Store
+*.log
+
+# Your course material and study data stay local by default.
+library/*
+!library/README.md
